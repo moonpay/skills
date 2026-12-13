@@ -154,6 +154,15 @@
       "skills": [
         "./skills/nansen-dca-tracker"
       ]
+    },
+    {
+      "name": "recta-skills",
+      "description": "Free preflight before cross-chain USDC/USDT transfers: total cost of your route and whether Recta proves a cheaper one, via Recta's public API.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/recta-cross-chain-preflight"
+      ]
     }
   ]
 }
