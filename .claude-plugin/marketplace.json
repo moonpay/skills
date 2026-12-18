@@ -154,6 +154,15 @@
       "skills": [
         "./skills/nansen-dca-tracker"
       ]
+    },
+    {
+      "name": "bitpont-skills",
+      "description": "Check a MoonPay wallet on Base against a Bitpont USDC to ETH quote and a gas reserve.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/bitpont-base-gas"
+      ]
     }
   ]
 }
